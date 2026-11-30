@@ -229,7 +229,6 @@ dissolved, and every mask pixel joins its nearest segment.
 
 ## Files
 
-| File | What |
 |---|---|
 | `run_mask.py` | the mask, from `data.bin` or TIFFs |
 | `train_unet.py`, `predict_unet.py` | the U-Net |
@@ -241,7 +240,6 @@ dissolved, and every mask pixel joins its nearest segment.
 | `axon_mask/paper_style.py` | the lab's figure style |
 | `models/unet_mean.pt`, `models/unet_mean_act.pt` | the shipped models |
 | `matplotlibrc` | the figure font (Arial), read when run from this folder |
-| `_build_from_lab_code.py` | **lab only**: rebuilds `axon_mask/` and `models/` from the lab pipeline |
 
 The modules in `axon_mask/` are copies of the lab pipeline's code, built by
 `_build_from_lab_code.py`: `movie.py` = `7_Axon_Imaging/GCaMP-axon/helper_axon_movie.py`, `mask.py` =

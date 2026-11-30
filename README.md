@@ -227,22 +227,3 @@ dissolved, and every mask pixel joins its nearest segment.
   `axon_mask.unet` from your own code, set the same variable first, or use an environment where
   numpy comes from pip (OpenBLAS, no OpenMP runtime of its own).
 
-## Files
-
-|---|---|
-| `run_mask.py` | the mask, from `data.bin` or TIFFs |
-| `train_unet.py`, `predict_unet.py` | the U-Net |
-| `make_example_data.py` | synthetic two-channel TIFF example |
-| `axon_mask/movie.py` | `data.bin` / TIFF readers, rigid registration |
-| `axon_mask/mask.py` | pass 1, pass 2, segments, overview figure |
-| `axon_mask/unet.py` | the U-Net, training, baseline, scoring, figures |
-| `axon_mask/dl_common.py` | device, seeding, Dice / IoU, early stopping |
-| `axon_mask/paper_style.py` | the lab's figure style |
-| `models/unet_mean.pt`, `models/unet_mean_act.pt` | the shipped models |
-| `matplotlibrc` | the figure font (Arial), read when run from this folder |
-
-The modules in `axon_mask/` are copies of the lab pipeline's code, built by
-`_build_from_lab_code.py`: `movie.py` = `7_Axon_Imaging/GCaMP-axon/helper_axon_movie.py`, `mask.py` =
-the settings and functions of `GCaMP-axon/gcamp_axon_activity_mask.py`, `unet.py` = those of
-`10_DL_demos/demo2_axon_segmentation/train_unet.py`. Their comments still mention the lab's
-data.

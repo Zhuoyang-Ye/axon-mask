@@ -1,0 +1,30 @@
+## Arial for every matplotlib figure on a computer, also from the scripts that
+## never call paper_style.use_paper_style() (which sets the same font).
+##
+## matplotlib reads this file from its config folder: copy it there once per
+## computer (SETUP.md, "Figure font"):
+##     Windows: %USERPROFILE%\.matplotlib\matplotlibrc
+##     Mac:     ~/.matplotlib/matplotlibrc
+## python -c "import matplotlib; print(matplotlib.matplotlib_fname())"
+## prints the file in use.
+
+font.family:      sans-serif
+font.sans-serif:  Arial, Helvetica, DejaVu Sans
+
+## math text ($R^2$) in the same font, not DejaVu Sans
+mathtext.fontset: custom
+mathtext.rm:      sans
+mathtext.it:      sans:italic
+mathtext.bf:      sans:bold
+mathtext.sf:      sans
+
+## gap between a panel title and the top of its plot, 1.2 x the 10 pt default
+## font (paper_style.TITLE_PAD): above where the top tick label reaches, so the
+## title can be cropped off without cutting the plot. A script with its own
+## font size sets its own: axes.titlepad = 1.2 * font size.
+axes.titlepad:    12
+
+## text kept as text in .pdf/.eps/.svg, so Illustrator can edit it
+pdf.fonttype:     42
+ps.fonttype:      42
+svg.fonttype:     none

@@ -1,0 +1,9 @@
+# tested with Python 3.12, numpy 2.2, scipy 1.15, scikit-image 0.25, matplotlib 3.10,
+# tifffile 2025.2, torch 2.10
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+matplotlib>=3.10
+tifffile>=2023.1
+# the U-Net only (train_unet.py, predict_unet.py)
+torch>=2.0
